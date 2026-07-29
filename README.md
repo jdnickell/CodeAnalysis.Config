@@ -30,6 +30,14 @@ When packed, the NuGet package contains:
 2. The `.props` file is automatically imported, which registers the `.globalconfig` via `GlobalAnalyzerConfigFiles` and enables `EnforceCodeStyleInBuild` and `EnableNETAnalyzers`
 3. The rules apply at build time. No files are copied into the consuming repo.
 
+## Getting Started
+
+1. Clone or fork this repo
+2. Define your team's rules in `CodeAnalysis.Config.globalconfig`
+3. Pack the project: `dotnet pack -c Release`
+4. Publish to your NuGet feed
+5. Install the package in consuming projects
+
 ## Consumer Configuration
 
 By default, all analyzer diagnostics are set to `warning` severity via `dotnet_analyzer_diagnostic.severity = warning`. This means consuming projects will see warnings for every rule that hasn't been explicitly configured to a different severity. This can be noisy for projects that haven't been cleaned up yet. Consider adjusting the default to `suggestion` if that's too aggressive for your team.
