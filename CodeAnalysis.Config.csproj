@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>netstandard2.0</TargetFramework>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <SuppressDependenciesWhenPacking>true</SuppressDependenciesWhenPacking>
+    <NoDefaultExcludes>true</NoDefaultExcludes>
+
+    <!-- NuGet package metadata -->
+    <PackageId>CodeAnalysis.Config</PackageId>
+    <Version>1.0.0</Version>
+    <Description>Shared code analysis rules distributed as a NuGet package via a global AnalyzerConfig file.</Description>
+    <PackageLicenseFile>LICENSE</PackageLicenseFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="CodeAnalysis.Config.props" Pack="true" PackagePath="build" />
+    <None Include="CodeAnalysis.Config.globalconfig" Pack="true" PackagePath="content" />
+    <None Include="LICENSE" Pack="true" PackagePath="" />
+  </ItemGroup>
+
+</Project>

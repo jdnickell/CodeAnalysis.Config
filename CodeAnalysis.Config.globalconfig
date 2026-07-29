@@ -1,0 +1,25 @@
+is_global = true
+
+# Default severity for all analyzer rules
+dotnet_analyzer_diagnostic.severity = warning
+
+#### .NET Code Style ####
+
+# IDE0090: Simplify new expression (use target-typed new)
+csharp_style_implicit_object_creation_when_type_is_apparent = true:suggestion
+
+#### .NET Code Quality ####
+
+# CA1062: Validate arguments of public methods (redundant with nullable reference types)
+dotnet_diagnostic.CA1062.severity = none
+
+#### Naming ####
+
+# IDE1006: Naming rule violation
+dotnet_diagnostic.IDE1006.severity = warning
+
+# -----------------------------------------------------------
+# These are just examples, define your own preferences.
+# See https://learn.microsoft.com/en-us/dotnet/fundamentals/code-analysis/overview 
+# for a full list of available diagnostic IDs and options.
+# -----------------------------------------------------------
